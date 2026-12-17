@@ -1,8 +1,8 @@
-# <COVID-19 DATA APPLICATION>
+# COVID-19 DATA APPLICATION
 
-<My application allows users to register then log in to explore COVID-19 statistics through data tables and dashboards as well as manage records and ask questions using an AI assistant. It is helpful for users who want to understand COVID-19 statistics in an interactive application>
+My application allows users to register then log in to explore COVID-19 statistics through data tables and dashboards as well as manage records and ask questions using an AI assistant. It is helpful for users who want to understand COVID-19 statistics in an interactive application
 
-**Data:** <The data comes from disease.sh COVID-19 API, https://disease.sh/v3/covid-19/countries>
+**Data:** The data comes from disease.sh COVID-19 API, https://disease.sh/v3/covid-19/countries
 
 ## Run it
 
